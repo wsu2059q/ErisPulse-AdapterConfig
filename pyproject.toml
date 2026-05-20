@@ -1,0 +1,20 @@
+[project]
+name = "ErisPulse-AdapterConfig"
+version = "1.0.0"
+description = "ErisPulse Dashboard adapter configuration module"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [ { name = "ErisPulse" } ]
+dependencies = [
+    "ErisPulse>=2.0.0",
+]
+
+[project.entry-points."erispulse.module"]
+"AdapterConfig" = "AdapterConfig:Main"
+
+[tool.setuptools.packages.find]
+include = ["AdapterConfig*"]
+
+[tool.setuptools.package-data]
+"AdapterConfig" = ["templates/**/*"]
