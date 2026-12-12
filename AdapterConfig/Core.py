@@ -15,6 +15,8 @@ _ICON_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 
 
 class Main(BaseModule):
+    min_sdk_version = "2.10.0"
+
     def __init__(self):
         self.sdk = sdk
         self.logger = sdk.logger.get_child("AdapterConfig")
