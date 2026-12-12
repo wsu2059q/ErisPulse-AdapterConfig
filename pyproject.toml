@@ -1,6 +1,6 @@
 [project]
 name = "ErisPulse-AdapterConfig"
-version = "1.0.0"
+version = "1.0.1"
 description = "ErisPulse Dashboard adapter configuration module"
 readme = "README.md"
 requires-python = ">=3.10"
